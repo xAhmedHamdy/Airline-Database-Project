@@ -1,4 +1,4 @@
-# Airline Reservation System (Flyra) — Airline Database Project
+# Airline Reservation System (Flyra) 
 
 A complete airline reservation system built on **Microsoft SQL Server** and **PHP** using the **PDO_SQLSRV** extension. The project provides a web interface for searching flights, booking seats, making payments and managing bookings, a database table management panel, and a SQL query runner. It also includes full design documentation (ERD, Relational Schema, UML diagrams and a Metadata document).
 
